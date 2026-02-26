@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Rounded square frame -->
+  <rect
+    x="20"
+    y="20"
+    width="160"
+    height="160"
+    rx="22"
+    fill="none"
+    stroke="#0BBDA5"
+    stroke-width="14"
+  />
+
+  <!-- Unique geometric Sigma -->
+  <path
+    d="M130 55 H75 Q65 55 72 65 L110 100 L72 135 Q65 145 75 145 H130"
+    fill="none"
+    stroke="#0BBDA5"
+    stroke-width="16"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
